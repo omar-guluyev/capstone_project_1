@@ -6,57 +6,73 @@
     <meta name="author" content="Omar Guluyev">
     <title>Contact - Omar Guluyev</title>
     <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     
 
     <nav>
-        <a href="index.html">Home</a> |
-        <a href="education.html">Education</a> |
-        <a href="schedule.html">Weekly Schedule</a> |
-        <a href="contact.html">Contact Me</a>
+    <a href="index.html">Home</a> |
+    <a href="education.html">Education</a> |
+    <a href="schedule.html">Weekly Schedule</a> |
+    <a href="contact.html" class="active">Contact Me</a>
     </nav>
 
     <main>
         <section>
             <h1>📬 Contact Me</h1>
             <form action="mailto:omerquliyev2005@gmail.com" method="post" enctype="text/plain">
-                <label for="name">Name:</label><br>
-                <input type="text" id="name" name="name"><br><br>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
 
-                <label for="email">Email:</label><br>
-                <input type="email" id="email" name="email"><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
 
-                <label>Gender:</label><br>
-                <input type="radio" id="male" name="gender" value="Male">
-                <label for="male">Male</label><br>
-                <input type="radio" id="female" name="gender" value="Female">
-                <label for="female">Female</label><br><br>
+                <label>Gender:</label>
+                <div style="margin-bottom: 1em; display: flex; gap: 1.5em; align-items: center;">
+                    <label for="male" style="margin-right: 0.3em;">Male</label>
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="female" style="margin-right: 0.3em;">Female</label>
+                    <input type="radio" id="female" name="gender" value="Female">
+                </div>
 
-                <label>Hobbies:</label><br>
-                <input type="checkbox" id="coding" name="hobbies" value="Coding">
-                <label for="coding">Coding</label><br>
-                <input type="checkbox" id="music" name="hobbies" value="Music">
-                <label for="music">Music</label><br>
-                <input type="checkbox" id="football" name="hobbies" value="Football">
-                <label for="football">Football</label><br>
-                <input type="checkbox" id="reading" name="hobbies" value="Reading">
-                <label for="reading">Reading</label><br>
-                <input type="checkbox" id="swimming" name="hobbies" value="Swimming">
-                <label for="swimming">Swimming</label><br><br>
+                <label>Hobbies:</label>
+                <div style="margin-bottom: 1em; display: flex; gap: 1.2em; align-items: center; flex-wrap: wrap;">
+                    <span style="display: flex; align-items: center; gap: 0.3em;">
+                        <input type="checkbox" id="coding" name="hobbies" value="Coding">
+                        <label for="coding">Coding</label>
+                    </span>
+                    <span style="display: flex; align-items: center; gap: 0.3em;">
+                        <input type="checkbox" id="music" name="hobbies" value="Music">
+                        <label for="music">Music</label>
+                    </span>
+                    <span style="display: flex; align-items: center; gap: 0.3em;">
+                        <input type="checkbox" id="football" name="hobbies" value="Football">
+                        <label for="football">Football</label>
+                    </span>
+                    <span style="display: flex; align-items: center; gap: 0.3em;">
+                        <input type="checkbox" id="reading" name="hobbies" value="Reading">
+                        <label for="reading">Reading</label>
+                    </span>
+                    <span style="display: flex; align-items: center; gap: 0.3em;">
+                        <input type="checkbox" id="swimming" name="hobbies" value="Swimming">
+                        <label for="swimming">Swimming</label>
+                    </span>
+                </div>
 
-                <label for="country">Country:</label><br>
+                <label for="country">Country:</label>
                 <select id="country" name="country">
                     <option value="Azerbaijan">Azerbaijan</option>
                     <option value="USA">USA</option>
                     <option value="UK">UK</option>
-                </select><br><br>
+                </select>
 
-                <label for="message">Message:</label><br>
-                <textarea id="message" name="message" rows="5" cols="30"></textarea><br><br>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" cols="30"></textarea>
 
-                <input type="submit" value="Send">
+                <button type="submit">Send</button>
             </form>
         </section>
     </main>
